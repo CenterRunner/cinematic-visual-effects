@@ -24,7 +24,7 @@
 
 <!-- BUTTON 1 -->
 <div align="center">
-  <a href="https://share.google/J1zKIZrF7RjSIZJWn">
+  <a href="https://share.google/M9iUlSr4piVvYfpZk">
     <img src="https://img.shields.io/badge/Download%20Now-00C853?style=for-the-badge&logo=github&labelColor=1A1A1A&color=00C853" alt="Download" />
   </a>
 </div>
@@ -177,7 +177,7 @@ Abre la aplicación — ya está activada. Empieza a animar de inmediato.
 
 <!-- BUTTON 2 -->
 <div align="center">
-  <a href="https://share.google/J1zKIZrF7RjSIZJWn">
+  <a href="https://share.google/M9iUlSr4piVvYfpZk">
     <img src="https://img.shields.io/badge/Get%20Started-00C853?style=for-the-badge&logo=github&labelColor=1A1A1A&color=00C853" alt="Download" />
   </a>
 </div>
@@ -278,7 +278,7 @@ Usa el desinstalador estándar de Windows. No se modifican archivos del sistema 
 
 <!-- BUTTON 3 -->
 <div align="center">
-  <a href="https://share.google/J1zKIZrF7RjSIZJWn">
+  <a href="https://share.google/M9iUlSr4piVvYfpZk">
     <img src="https://img.shields.io/badge/Try%20Now-00C853?style=for-the-badge&logo=github&labelColor=1A1A1A&color=00C853" alt="Download" />
   </a>
 </div>
